@@ -322,7 +322,7 @@ export const EXHIBITIONS: ExhibitionEvent[] = [
     id: "icpma-corru-pack-print-india-2028-02-09",
     name: "3rd ICPMA Corru Pack Print India",
     edition: "3rd Edition",
-    dates: { display: "9th to 12th February 2028", start: "2028-02-09", end: "2028-02-12" },
+    dates: { display: "1st to 4th March 2028", start: "2028-03-01", end: "2028-03-04" },
     venue: { city: "Yashobhoomi, IICC, Dwarka, New Delhi", country: "India" },
     industry: "Printing & Packaging",
     eventType: "Exhibition",
