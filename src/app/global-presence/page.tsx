@@ -141,9 +141,7 @@ export default function GlobalPresencePage() {
 
                   <div>
                     <div className="flex items-center justify-between mb-8">
-                      <span className="font-mono text-xs font-semibold text-neutral-400 group-hover:text-red-600 transition-colors tracking-wider">
-                         {formattedIndex}
-                      </span>
+                    
                       <div className="w-10 h-10 rounded-2xl bg-neutral-100 border border-neutral-200/80 flex items-center justify-center text-neutral-700 group-hover:bg-red-600 group-hover:text-white group-hover:border-red-600 transition-all duration-300 shadow-2xs">
                         <Globe size={18} />
                       </div>
