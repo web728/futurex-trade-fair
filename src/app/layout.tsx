@@ -4,6 +4,7 @@ import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
 import { company } from '@/data/company';
 import './globals.css';
+import { HideOnRoutes } from '@/components/layout/HideOnRoutes';
 
 const inter = Inter({ 
   subsets: ['latin'], 
@@ -102,7 +103,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en" className="scroll-smooth">
       <body className={`${inter.variable} ${manrope.variable} font-sans antialiased bg-[#07080A] text-[#F3F4F6] min-h-screen flex flex-col relative`}>
-        <Header />
+       <HideOnRoutes>
+  <Header />
+</HideOnRoutes>
         <main className="flex-grow">{children}</main>
         <Footer />
         <script 
