@@ -1,18 +1,18 @@
 import type { Exhibition } from './exhibition-time';
 
 export const EXHIBITIONS: readonly Exhibition[] = [
-  {
-    id: 1,
-    title: "Nepal Electric, Power & Lights International Expo",
-    edition: "5th Edition",
-    start: "2026-12-18",
-    end: "2026-12-20",
-    venue: "Bhrikuti Mandap, Kathmandu",
-    country: "Nepal",
-    url: "https://www.nepalpowerelec.com",
-    category: "Power & Energy",
-    logo: "expo-01.png",
-  },
+  // {
+  //   id: 1,
+  //   title: "Nepal Electric, Power & Lights International Expo",
+  //   edition: "5th Edition",
+  //   start: "2026-12-18",
+  //   end: "2026-12-20",
+  //   venue: "Bhrikuti Mandap, Kathmandu",
+  //   country: "Nepal",
+  //   url: "https://www.nepalpowerelec.com",
+  //   category: "Power & Energy",
+  //   logo: "expo-01.png",
+  // },
   {
     id: 2,
     title: "Odisha Mining & Infrastructure International Expo",
@@ -185,8 +185,8 @@ export const EXHIBITIONS: readonly Exhibition[] = [
     id: 16,
     title: "ICPMA Corru Pack Print India",
     edition: "3rd Edition",
-    start: "2028-02-09",
-    end: "2028-02-12",
+    start: "2028-03-01",
+    end: "2028-03-04",
     venue: "Yashobhoomi, IICC, Dwarka, New Delhi",
     country: "India",
     url: "https://www.corrupackprintindia.org",
